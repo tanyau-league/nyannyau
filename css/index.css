@@ -1,0 +1,183 @@
+*{
+	margin: 0;
+	padding: 0;
+	font-size: 1.9vh;
+	color:#161618;
+	border-radius: 0.5vh;
+}
+button{
+	border: none;
+	background: #eee;
+	cursor: pointer;
+}
+.header,.operation{
+	height: 6vh;
+	padding: 1vh;
+	width: calc(100vw - 2vh);
+	background: #39533b;
+	z-index: 5;
+}
+
+.operation{
+	height: 8vh;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+}
+
+.header #title{
+	position: absolute;
+	top: -1vh;
+	left: -1vh;
+	font-size: 4vh;
+	line-height: 4vh;
+	font-weight: bold;
+	color: #ffffff66;
+	z-index: 6;
+}
+.header #kyoku{
+	position: absolute;
+	top: 1vh;
+	left: 2vh;
+	font-size: 3vh;
+	line-height: 6vh;
+	font-weight: bold;
+	z-index: 7;
+	color: #eee;
+}
+.header button#nameset{
+	position: absolute;
+	right: 2vh;
+	top: 2vh;
+	height: 4vh;
+	padding: 0 1vh;
+}
+.data{
+	height: 80vh;
+	width: calc(100vw - 2vh);
+	padding: 1vh;
+	background: #eee;
+	overflow-y: scroll;
+}
+.data ul{
+	list-style: none;
+	position: relative;
+	top: 0;
+	left: 0;
+	z-index: 2;
+}
+.data li>div{
+	width: 100%;
+	height: auto;
+	background: #fff;
+	border-radius: 0.5vh;
+	margin-bottom: 1vh;
+	box-shadow:0px 2px 4px #00000033;
+}
+.data img{
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	margin: auto;
+	width: 100vw;
+	height: auto;
+	opacity: 0.7;
+	z-index: 1;
+}
+.data ul li div p.datahead{
+	color: #fff;
+	font-weight: bold;
+	background: #000;
+}
+.data ul li div.reach p.datahead{
+	background: #719f3d;
+}
+.data ul li div.ron p.datahead{
+	background: #da7f30;
+}
+.data ul li div.tsumo p.datahead{
+	background: #da3333;
+}
+.data ul li div.round p.datahead{
+	background: linear-gradient(90deg,#39533b 40%,#2e3b37);
+}
+.data ul li div.agari_kyoutaku p.datahead{
+	background: #8d6e62;
+}
+.data ul li div.ryuukyoku p.datahead{
+	background: #525f8d;
+}
+.data ul li div.ryuumann p.datahead{
+	background: #654a8d;
+}
+.data ul li div.chuuto p.datahead{
+	background: #3f3e4c;
+}
+.data ul li div.sub{
+	width:70%;
+	margin-left: 30%;
+}
+.data ul li div p{
+	padding: 2%;
+}
+.operation{
+	border-radius: 0.5vh 0.5vh 0 0;
+}
+.header{
+	border-radius: 0 0 0.5vh 0.5vh;
+}
+.operation button{
+	width: 20vw;
+	height: 100%;
+	margin: 0 0.5vw;
+	font-size: 5vw;
+	font-weight: bold;
+	color: #eee;
+	text-shadow: #00000066 0 0px 5px;
+	box-shadow: #00000066 0 0px 5px;
+}
+.operation button#tsumo{
+	background:#da3333;
+}
+.operation button#ron{
+	background:#da7f30;
+}
+.operation button#reach{
+	background:#719f3d;
+}
+.operation button#ryuukyoku{
+	background:#525f8d;
+	float: right;
+}
+.kuroi{
+	height: 100vh;
+	width: 100vw;
+	background: #00000088;
+	z-index: 20;
+	position: fixed;
+	top: 0;
+	left: 0;
+	user-select: none;
+}
+.namesetdiv{
+	width: 80vw;
+	height: 80vh;
+	padding: 2vh 2vw;
+	background: #fff;
+	position: fixed;
+	z-index: 21;
+	left: 8vw;
+	top: 8vh;
+}
+.namesetdiv h1{
+	font-size: 4vh;
+	text-align: center;
+	margin: 2vh;
+}
+.namesetdiv button{
+	display: block;
+	padding:3.4vh;
+	margin: 1vh auto;
+}

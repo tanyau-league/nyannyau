@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+		<title>NyanNyau - 对局计分工具</title>
+		<link rel="stylesheet" href="css/index.css">
+	</head>
+	<body>
+		<div class="kuroi"></div>
+		<div class="namesetdiv">
+			<h1>选手名设定</h1>
+			<button onclick='rename(1)'>选手 1（东起）：<p>未命名</p></button>
+			<button onclick='rename(2)'>选手 2（南起）：<p>未命名</p></button>
+			<button onclick='rename(3)'>选手 3（西起）：<p>未命名</p></button>
+			<button onclick='rename(4)'>选手 4（北起）：<p>未命名</p></button>
+			<button onclick='wap(0)'>确定</button>
+		</div>
+		<div class="header">
+			<p id='title'>NyanNyau</p>
+			<p id='kyoku'>东 1 局 0 本场</p>
+			<button id='nameset' onclick='wap(1)'>选手名设定</button>
+		</div>
+		<div class="data">
+			<img src="svg.svg" alt="">
+			<ul>
+				<!-- <li>
+					<div class="round">
+						<p class='datahead'>◆ 下一局</p>
+					</div>
+				</li>
+				<li>
+					<div class="reach">
+						<p class='datahead'>立直</p>
+						<p><span>人名</span> 立直</p>
+					</div>
+				</li>
+				<li>
+					<div class="ron">
+						<p class='datahead'>荣和</p>
+						<p><span>人名</span> <span>+0</span></p>
+						<p><span>人名</span> <span>-0</span></p>
+					</div>
+				</li>
+				<li>
+					<div class="tsumo">
+						<p class='datahead'>自摸</p>
+						<p><span>人名</span> <span>+0</span></p>
+						<p><span>人名</span> <span>-0</span> <span>人名</span> <span>-0</span> <span>人名</span> <span>-0</span></p>
+					</div>
+				</li>
+				<li>
+					<div class="agari_kyoutaku sub">
+						<p class='datahead'>和牌供托获得</p>
+						<p><span>人名</span> <span>+0</span></p>
+					</div>
+				</li>
+				<li>
+					<div class="ryuukyoku">
+						<p class='datahead'>流局</p>
+						<p><span>人名</span> <span>+0</span>  <span>人名</span> <span>+0</span> <span>人名</span> <span>-0</span>  <span>人名</span> <span>-0</span></p>
+					</div>
+				</li>
+				<li>
+					<div class="ryuumann">
+						<p class='datahead'>流局满贯</p>
+						<p><span>人名</span> <span>+0</span>  <span>人名</span> <span>+0</span> <span>人名</span> <span>-0</span>  <span>人名</span> <span>-0</span></p>
+					</div>
+				</li>
+				<li>
+					<div class="chuuto">
+						<p class='datahead'>◆ 途中流局</p>
+					</div>
+				</li>
+				<li>
+					<div class="round">
+						<p class='datahead'>◆ 下一局</p>
+					</div>
+				</li>
+				<li>
+					<div class="reach">
+						<p class='datahead'>立直</p>
+						<p><span>人名</span> 立直</p>
+					</div>
+				</li> -->
+			</ul>
+		</div>
+		<div class="operation">
+			<button id='tsumo'>自摸</button>
+			<button id='ron'>荣和</button>
+			<button id='reach'>立直</button>
+			<button id='ryuukyoku'>流局</button>
+		</div>
+	</body>
+	<script src="js/index.js"></script>
+	<script type="text/javascript">
+		// safari 特攻
+		window.onload = function() {
+			document.addEventListener('touchstart', function(event) {
+				if (event.touches.length > 1) {
+					event.preventDefault();
+				}
+			});
+			var lastTouchEnd = 0;
+			document.addEventListener('touchend', function(event) {
+				var now = (new Date()).getTime();
+				if (now - lastTouchEnd <= 300) {
+					event.preventDefault();
+				}
+				lastTouchEnd = now;
+			}, false);
+			document.addEventListener('gesturestart', function(event) {
+				event.preventDefault();
+			});
+		}
+		
+	</script>
+</html>
